@@ -1,0 +1,8 @@
+name = "BEB-Fabric-1.21-7.0.0.jar"
+filename = "BEB-Fabric-1.21-7.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/pcqEicMM/versions/pzlybj4T/BEB-Fabric-1.21-7.0.0.jar"
+hash-format = "sha1"
+hash = "0d0debf53c1323b84ce1d261d8700a986c5d2af1"

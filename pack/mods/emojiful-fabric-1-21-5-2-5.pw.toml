@@ -1,0 +1,8 @@
+name = "Emojiful-Fabric-1.21-5.2.5.jar"
+filename = "Emojiful-Fabric-1.21-5.2.5.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/72GXx2MO/versions/BAHeKXd7/Emojiful-Fabric-1.21-5.2.5.jar"
+hash-format = "sha1"
+hash = "d043a5024459df6ffc171c347132bd96a640619c"

@@ -1,0 +1,8 @@
+name = "jmi-fabric-1.21.1-1.9.1.jar"
+filename = "jmi-fabric-1.21.1-1.9.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/M1ZKbfkJ/versions/SYWIob8N/jmi-fabric-1.21.1-1.9.1.jar"
+hash-format = "sha1"
+hash = "b214a223c6b234e6b7c2300e0f53d5c88af13339"

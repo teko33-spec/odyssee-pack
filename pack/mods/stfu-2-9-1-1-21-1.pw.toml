@@ -1,0 +1,8 @@
+name = "Stfu-2.9.1-1.21.1.jar"
+filename = "Stfu-2.9.1-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Rg9WdvvR/versions/TaHYHWoM/Stfu-2.9.1-1.21.1.jar"
+hash-format = "sha1"
+hash = "a6489ad62ca9e1a40705cbd668b5496802feeaf9"

@@ -1,0 +1,8 @@
+name = "nomorepopups-fabric-1.20.1-2.3.0.jar"
+filename = "nomorepopups-fabric-1.20.1-2.3.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/sAdB6HVW/versions/ulaDRzFZ/nomorepopups-fabric-1.20.1-2.3.0.jar"
+hash-format = "sha1"
+hash = "cfc1e01f2915ffd59ce58bfb3069103d0b70ae4a"

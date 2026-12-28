@@ -1,0 +1,8 @@
+name = "arc-fabric-9.2.1.jar"
+filename = "arc-fabric-9.2.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/H3eKhxi7/versions/Jgt7l2KO/arc-fabric-9.2.1.jar"
+hash-format = "sha1"
+hash = "fd6deaf62e0086667eb9159e2b46d0e7a466a5b3"

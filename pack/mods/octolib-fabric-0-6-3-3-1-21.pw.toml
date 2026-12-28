@@ -1,0 +1,8 @@
+name = "OctoLib-FABRIC-0.6.3.3-1.21.jar"
+filename = "OctoLib-FABRIC-0.6.3.3-1.21.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/RH2KUdKJ/versions/gzGvSo8t/OctoLib-FABRIC-0.6.3.3%2B1.21.jar"
+hash-format = "sha1"
+hash = "cd60981171225859d9c1a400bc31c83dd89d4cd0"

@@ -1,0 +1,8 @@
+name = "tlib-fabric-1.5.0-1.21.1.jar"
+filename = "tlib-fabric-1.5.0-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/sBn7rVvc/versions/A2LHY83S/tlib-fabric-1.5.0-1.21.1.jar"
+hash-format = "sha1"
+hash = "48f8d5095f2293f18f4a4d9a1c675795235b6353"

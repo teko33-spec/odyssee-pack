@@ -1,0 +1,8 @@
+name = "cobbledgacha-fabric-1.21.1-3.0.3.jar"
+filename = "cobbledgacha-fabric-1.21.1-3.0.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/c1OpnQs3/versions/kqpoF9m4/cobbledgacha-fabric-1.21.1-3.0.3.jar"
+hash-format = "sha1"
+hash = "333a38b02471dddc0a3efc03dc70a82a23a6d2d7"

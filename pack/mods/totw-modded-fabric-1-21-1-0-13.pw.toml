@@ -1,0 +1,8 @@
+name = "totw_modded-fabric-1.21-1.0.13.jar"
+filename = "totw_modded-fabric-1.21-1.0.13.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/54eqfZSC/versions/sPueI5XU/totw_modded-fabric-1.21-1.0.13.jar"
+hash-format = "sha1"
+hash = "377b8a1108043f914e1cca50c2f3ea06c8668b48"

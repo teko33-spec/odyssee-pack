@@ -1,0 +1,8 @@
+name = "counter-fabric-1.8.4-1.9.5.jar"
+filename = "counter-fabric-1.8.4-1.9.5.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/rj8uLYP4/versions/nKXRHvUu/counter-fabric-1.8.4-1.9.5.jar"
+hash-format = "sha1"
+hash = "5905ec15bdd7dd918ac83dc4ef0e11a504218daa"

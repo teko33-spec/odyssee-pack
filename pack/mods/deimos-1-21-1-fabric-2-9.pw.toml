@@ -1,0 +1,8 @@
+name = "deimos-1.21.1-fabric-2.9.jar"
+filename = "deimos-1.21.1-fabric-2.9.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/WQaxNzFg/versions/kMayq0Xz/deimos-1.21.1-fabric-2.9.jar"
+hash-format = "sha1"
+hash = "16ed566af20c9978215f67779e2e6adef62f9e1c"

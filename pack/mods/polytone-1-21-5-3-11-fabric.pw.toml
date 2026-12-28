@@ -1,0 +1,8 @@
+name = "polytone-1.21-5.3.11-fabric.jar"
+filename = "polytone-1.21-5.3.11-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/3qAYkBMB/versions/YSNTx3px/polytone-1.21-5.3.11-fabric.jar"
+hash-format = "sha1"
+hash = "8f6dea58df29ec0368c7c04de1f9b90b691385c9"

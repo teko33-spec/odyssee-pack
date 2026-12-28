@@ -1,0 +1,8 @@
+name = "itemrestrictions-fabric-9.1.1.jar"
+filename = "itemrestrictions-fabric-9.1.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/rU60qFq2/versions/gcdDbJMB/itemrestrictions-fabric-9.1.1.jar"
+hash-format = "sha1"
+hash = "425cbb486978e3733fd5d73004d339fcee5cbff4"

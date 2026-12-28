@@ -1,0 +1,8 @@
+name = "NBTac-FABRIC-1.21.1-2.1.jar"
+filename = "NBTac-FABRIC-1.21.1-2.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/UR0ocuEt/versions/5Cc4iwcu/NBTac-FABRIC-1.21.1-2.1.jar"
+hash-format = "sha1"
+hash = "0307d1db4ed38f5a49ada2edc5065a0f910527bd"

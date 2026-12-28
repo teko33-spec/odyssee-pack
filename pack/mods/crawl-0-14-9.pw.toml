@@ -1,0 +1,8 @@
+name = "crawl-0.14.9.jar"
+filename = "crawl-0.14.9.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/H1JOVjhn/versions/KQ0hsUlb/crawl-0.14.9.jar"
+hash-format = "sha1"
+hash = "a4bb730d0fb33d4009ece873604d2e07d96a0a94"

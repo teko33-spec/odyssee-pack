@@ -1,0 +1,8 @@
+name = "entityculling-fabric-1.12.3-mc1.21.1.jar"
+filename = "entityculling-fabric-1.12.3-mc1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/NNAgCjsB/versions/THpz6wLh/entityculling-fabric-1.12.3-mc1.21.1.jar"
+hash-format = "sha1"
+hash = "f4e1efe2c9423c83b9caa61b19f82634a8d18528"

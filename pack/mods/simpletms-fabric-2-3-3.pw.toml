@@ -1,0 +1,8 @@
+name = "SimpleTMs-fabric-2.3.3.jar"
+filename = "SimpleTMs-fabric-2.3.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/yFqR0DNc/versions/uWiIETYV/SimpleTMs-fabric-2.3.3.jar"
+hash-format = "sha1"
+hash = "3433763bf6e20639213fd31a45da187968e61ffe"

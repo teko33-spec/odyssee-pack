@@ -1,0 +1,14 @@
+{
+  "enabled": true,
+  "toggleKeyModifier": "CTRL",
+  "appearAnimation": "FADE",
+  "idleAnimation": "NONE",
+  "appearDelayMs": 250,
+  "itemSizePercent": 100,
+  "showItemInfo": true,
+  "infoDelaySeconds": 2,
+  "fitItemInfoToScreen": true,
+  "minItemInfoScalePercent": 50,
+  "favoritesOverlap": "HIDE",
+  "hideWhileHoldingItem": true
+}

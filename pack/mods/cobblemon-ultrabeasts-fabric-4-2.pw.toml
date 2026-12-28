@@ -1,0 +1,13 @@
+name = "cobblemon_ultrabeasts-fabric-4.2.jar"
+filename = "cobblemon_ultrabeasts-fabric-4.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "7db1a3160e9324179358500e4b22bc04f98f461a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9533951
+project-id = 1333072

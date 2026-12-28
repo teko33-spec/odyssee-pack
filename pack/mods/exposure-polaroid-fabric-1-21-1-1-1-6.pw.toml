@@ -1,0 +1,8 @@
+name = "exposure_polaroid-fabric-1.21.1-1.1.6.jar"
+filename = "exposure_polaroid-fabric-1.21.1-1.1.6.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/WEWiqYkW/versions/39rX3191/exposure_polaroid-fabric-1.21.1-1.1.6.jar"
+hash-format = "sha1"
+hash = "ae68d64f207a43f595ab8eab0206b58bbc3cb915"

@@ -1,0 +1,8 @@
+name = "MoogsTemplesReimagined-universal-1.21-2.1.1.jar"
+filename = "MoogsTemplesReimagined-universal-1.21-2.1.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/UNanzCXS/versions/8tm9EzuO/MoogsTemplesReimagined-universal-1.21-2.1.1.jar"
+hash-format = "sha1"
+hash = "bad31ba1622a2ec1363152f304c3a52e63f335b8"

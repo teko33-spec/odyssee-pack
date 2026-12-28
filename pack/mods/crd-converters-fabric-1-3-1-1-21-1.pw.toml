@@ -1,0 +1,8 @@
+name = "crd_converters-fabric-1.3.1-1.21.1.jar"
+filename = "crd_converters-fabric-1.3.1-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/DQcVN2GF/versions/SMVtiNzs/crd_converters-fabric-1.3.1%2B1.21.1.jar"
+hash-format = "sha1"
+hash = "c3fce176879772850ebe866886dfb00df22d92f4"

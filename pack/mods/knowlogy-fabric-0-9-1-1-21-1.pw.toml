@@ -1,0 +1,8 @@
+name = "knowlogy-fabric-0.9.1-1.21.1.jar"
+filename = "knowlogy-fabric-0.9.1-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/V4OTaHaq/versions/9K1CulVF/knowlogy-fabric-0.9.1-1.21.1.jar"
+hash-format = "sha1"
+hash = "f5a5447d0420a21b52df8f2333cd14ac23737163"

@@ -1,0 +1,8 @@
+name = "geckolib-fabric-1.21.1-4.9.6.jar"
+filename = "geckolib-fabric-1.21.1-4.9.6.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/8BmcQJ2H/versions/RqHzSFlo/geckolib-fabric-1.21.1-4.9.6.jar"
+hash-format = "sha1"
+hash = "8cad3c9fb8a9005fc9ce8f7f115f4186fac01c7a"

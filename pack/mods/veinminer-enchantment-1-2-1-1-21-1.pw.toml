@@ -1,0 +1,8 @@
+name = "veinminer-enchantment-1.2.1-1.21.1.jar"
+filename = "veinminer-enchantment-1.2.1-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/EfcAYyUG/versions/zzMzaeLr/ly-veinminer-enchantment-1.2.1.jar"
+hash-format = "sha1"
+hash = "2acc52494c9ce43b479022fcabe4e639dad06978"

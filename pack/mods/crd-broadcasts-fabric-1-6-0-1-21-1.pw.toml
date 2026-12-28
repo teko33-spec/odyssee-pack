@@ -1,0 +1,8 @@
+name = "crd_broadcasts-fabric-1.6.0-1.21.1.jar"
+filename = "crd_broadcasts-fabric-1.6.0-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/TmNAjS6y/versions/PkGYDT1r/crd_broadcasts-fabric-1.6.0%2B1.21.1.jar"
+hash-format = "sha1"
+hash = "325de9019ae7cb149f4b44acd942971cffbee7a8"

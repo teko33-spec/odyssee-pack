@@ -1,0 +1,8 @@
+name = "arts_and_crafts-fabric-1.21.1-1.6.1.jar"
+filename = "arts_and_crafts-fabric-1.21.1-1.6.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/JI9mEkvq/versions/cvTUXGqW/arts_and_crafts-fabric-1.21.1-1.6.1.jar"
+hash-format = "sha1"
+hash = "edd35dc1599758c5406dc3ae1bdaaa995fd87ad4"

@@ -1,0 +1,8 @@
+name = "letsparkour-1.21.1-2.3.jar"
+filename = "letsparkour-1.21.1-2.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/yCBnCQ6f/versions/1hlqR6Ru/letsparkour-1.21.1-2.3.jar"
+hash-format = "sha1"
+hash = "890e516c971e11b47c36a28b3e20c57ff5e48c7b"

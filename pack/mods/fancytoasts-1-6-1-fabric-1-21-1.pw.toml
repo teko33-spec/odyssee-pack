@@ -1,0 +1,8 @@
+name = "fancytoasts-1.6.1-fabric-1.21.1.jar"
+filename = "fancytoasts-1.6.1-fabric-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/eUziWqPC/versions/ma01ecig/fancytoasts-1.6.1-fabric-1.21.1.jar"
+hash-format = "sha1"
+hash = "2777f71535bfda2db1d08c278b2ef95c68f09eec"

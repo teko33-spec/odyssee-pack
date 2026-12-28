@@ -1,0 +1,8 @@
+name = "effectual-fabric-1.4.2-1.21.1.jar"
+filename = "effectual-fabric-1.4.2-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/OoF97Pto/versions/hw9yuzZL/effectual-fabric-1.4.2-1.21.1.jar"
+hash-format = "sha1"
+hash = "97944c61d7d019a83fa26d194a8267b6f72a0e0e"

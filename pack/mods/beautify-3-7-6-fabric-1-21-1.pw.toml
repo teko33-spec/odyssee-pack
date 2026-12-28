@@ -1,0 +1,8 @@
+name = "beautify-3.7.6-fabric-1.21.1.jar"
+filename = "beautify-3.7.6-fabric-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/DhSSvaxs/versions/1i6PMtg7/beautify-3.7.6-fabric%2B1.21.1.jar"
+hash-format = "sha1"
+hash = "6059c9dd4749c1a2cf95b3f50a88d3569e5810f1"

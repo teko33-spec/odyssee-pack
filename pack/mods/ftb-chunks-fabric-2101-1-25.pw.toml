@@ -1,0 +1,13 @@
+name = "ftb-chunks-fabric-2101.1.25.jar"
+filename = "ftb-chunks-fabric-2101.1.25.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c97cc8c4588c6d815e3021949168259d01f657b8"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10122162
+project-id = 472657

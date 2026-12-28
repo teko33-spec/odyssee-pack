@@ -1,0 +1,8 @@
+name = "emotecraft-for-MC1.21.1-2.4.12-fabric.jar"
+filename = "emotecraft-for-MC1.21.1-2.4.12-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/pZ2wrerK/versions/daqt5qcK/emotecraft-for-MC1.21.1-2.4.12-fabric.jar"
+hash-format = "sha1"
+hash = "9be2a237e27f20d2d00f0036a8be53d7d66c5df5"

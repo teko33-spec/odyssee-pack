@@ -1,0 +1,8 @@
+name = "rechiseled-1.3.0.1-fabric-mc1.21.jar"
+filename = "rechiseled-1.3.0.1-fabric-mc1.21.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/B0g2vT6l/versions/GZx9he1D/rechiseled-1.3.0.1-fabric-mc1.21.jar"
+hash-format = "sha1"
+hash = "2f299b1e9789e70fddb535afe915e2c832bcd42f"

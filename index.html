@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cobblemon odyssée</title><link rel="icon" href="icone.png">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#14121e;color:#ece9f5;font:17px/1.55 system-ui,"Segoe UI",sans-serif}
+header{min-height:58vh;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;text-align:center;padding:40px 20px 34px;background:linear-gradient(#14121e33,#14121e88 55%,#14121e),url(fond.jpg) center/cover}
+header img{width:104px;height:104px;image-rendering:pixelated}h1{font-size:clamp(34px,7vw,60px);line-height:1.1;margin:12px 0 6px;text-shadow:0 3px 18px #000}header p{margin:0;text-shadow:0 2px 8px #000}
+main{max-width:720px;margin:0 auto;padding:10px 20px 60px}ol{list-style:none;padding:0;margin:0;counter-reset:e}li{counter-increment:e;padding:24px 0 24px 62px;position:relative;border-bottom:1px solid #322d48}
+li:before{content:counter(e);position:absolute;left:0;top:24px;width:40px;height:40px;border-radius:8px;background:#ffd35a;color:#201a08;font-weight:700;display:grid;place-items:center}
+h2{font-size:21px;margin:5px 0 6px}li p{margin:0 0 14px;color:#c4bfd6}li p:last-child{margin:0}
+.b{display:inline-block;border:0;cursor:pointer;font:600 17px system-ui,"Segoe UI",sans-serif;padding:12px 20px;border-radius:8px;background:#ffd35a;color:#201a08;text-decoration:none}.b.s{background:#322d48;color:#ece9f5}.b:focus-visible,summary:focus-visible{outline:3px solid #8ae8ff;outline-offset:2px}
+details{margin-top:14px;color:#c4bfd6}summary{cursor:pointer;color:#8ae8ff}code{display:block;overflow-wrap:anywhere;background:#0d0b15;padding:10px 12px;border-radius:8px;margin:10px 0;color:#ece9f5}
+footer{color:#948eac;font-size:14px;margin-top:28px}
+</style></head><body>
+<header><img src="icone.png" alt=""><h1>Cobblemon odyssée</h1><p>263 mods et packs, installés et mis à jour tout seuls.</p></header>
+<main><ol>
+<li><h2>Installe Prism Launcher</h2><p>C'est gratuit. Ouvre-le une fois et connecte ton compte Microsoft (celui de Minecraft).</p><a class="b s" href="https://prismlauncher.org/download/">Télécharger Prism Launcher</a></li>
+<li><h2>Ajoute le pack</h2><p>Clique, accepte l'ouverture de Prism, puis valide.</p><a class="b" href="prismlauncher://import?url=https%3A%2F%2Fteko33-spec.github.io%2Fodyssee-pack%2Flanceur.zip">Ajouter à Prism Launcher</a>
+<details><summary>Le bouton ne fait rien ?</summary>Dans Prism : « Ajouter une instance », puis « Importer ». Colle ce lien et valide.<code id="l">https://teko33-spec.github.io/odyssee-pack/lanceur.zip</code><button class="b s" id="c">Copier le lien</button></details></li>
+<li><h2>Lance le jeu</h2><p>Le premier lancement télécharge tous les mods : laisse-lui quelques minutes. Ensuite, les mises à jour se font toutes seules à chaque lancement.</p><p>Si une fenêtre te demande de télécharger un mod à la main, suis ses liens : certains auteurs l'exigent.</p></li>
+</ol><footer>Pack de fans, non officiel. Ni Mojang, ni Microsoft, ni les ayants droit des marques citées n'y sont associés. Chaque mod appartient à son auteur.</footer></main>
+<script>document.getElementById('c').onclick=function(){var b=this;navigator.clipboard.writeText(document.getElementById('l').textContent).then(function(){b.textContent='Lien copié'})}</script>
+</body></html>

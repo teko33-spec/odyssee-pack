@@ -1,0 +1,8 @@
+name = "itemzoomer-fabric-2.4.0-1.21.1.jar"
+filename = "itemzoomer-fabric-2.4.0-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/OgBgQ2NP/versions/CdMWQXff/itemzoomer-fabric-2.4.0-1.21.1.jar"
+hash-format = "sha1"
+hash = "a734c41fd4d07539af53697d4ee6f7aa3b3a4e32"

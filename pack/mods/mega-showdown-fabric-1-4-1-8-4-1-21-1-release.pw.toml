@@ -1,0 +1,8 @@
+name = "mega_showdown-fabric-1.4-1.8.4-1.21.1-release.jar"
+filename = "mega_showdown-fabric-1.4-1.8.4-1.21.1-release.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/SszvX85I/versions/ZyP6pGGc/mega_showdown-fabric-1.4%2B1.8.4%2B1.21.1-release.jar"
+hash-format = "sha1"
+hash = "2ee181051c1a7ac5bbb8d9ffabdf283631669d01"

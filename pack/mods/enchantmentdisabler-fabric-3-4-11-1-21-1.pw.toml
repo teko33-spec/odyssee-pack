@@ -1,0 +1,8 @@
+name = "enchantmentdisabler-fabric-3.4.11-1.21.1.jar"
+filename = "enchantmentdisabler-fabric-3.4.11-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Kd03i2oU/versions/1idhTT54/enchantmentdisabler-fabric-3.4.11%2B1.21.1.jar"
+hash-format = "sha1"
+hash = "d5cb2efcd35c14d197f07b6bf6ba031290ac3444"

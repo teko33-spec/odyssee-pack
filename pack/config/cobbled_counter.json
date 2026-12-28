@@ -1,0 +1,7 @@
+{
+  "ignoreFormFor": [],
+  "noBroadcastFor": [],
+  "minimumStreakForBroadcast": 0,
+  "broadcastLocation": "CHAT",
+  "debug": false
+}

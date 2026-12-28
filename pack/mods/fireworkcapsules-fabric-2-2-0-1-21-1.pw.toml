@@ -1,0 +1,8 @@
+name = "fireworkcapsules-fabric-2.2.0+1.21.1.jar"
+filename = "fireworkcapsules-fabric-2.2.0+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/zBOfzARU/versions/nuXJpPUr/fireworkcapsules-fabric-2.2.0%2B1.21.1.jar"
+hash-format = "sha1"
+hash = "615486b0e7df295f58b31f373474e12cce5b4232"

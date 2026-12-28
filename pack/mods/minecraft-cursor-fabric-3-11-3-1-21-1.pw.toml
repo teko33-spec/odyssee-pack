@@ -1,0 +1,8 @@
+name = "minecraft-cursor-fabric-3.11.3+1.21.1.jar"
+filename = "minecraft-cursor-fabric-3.11.3+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/o5fhgLeQ/versions/F7TTv9rc/minecraft-cursor-fabric-3.11.3%2B1.21.1.jar"
+hash-format = "sha1"
+hash = "1391a296bba14d33ff24faf11c948c3968b7c6ac"

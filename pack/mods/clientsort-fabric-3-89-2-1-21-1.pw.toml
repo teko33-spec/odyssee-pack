@@ -1,0 +1,13 @@
+name = "clientsort-fabric-3.89.2+1.21.1.jar"
+filename = "clientsort-fabric-3.89.2+1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "7c1ae805ff24a4d69a17a5e8b819e6dfb5355297"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8978782
+project-id = 1049891

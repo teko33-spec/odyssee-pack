@@ -1,0 +1,13 @@
+name = "ftb-teams-fabric-2101.1.12.jar"
+filename = "ftb-teams-fabric-2101.1.12.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "bd726c1139e28e629889c5614bb78d3b6682d132"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9434082
+project-id = 438497

@@ -1,0 +1,8 @@
+name = "chatanimation-fabric-1.3.6-mc1.21.jar"
+filename = "chatanimation-fabric-1.3.6-mc1.21.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/DnNYdJsx/versions/sRAWVgYL/chatanimation-fabric-1.3.6%2Bmc1.21.jar"
+hash-format = "sha1"
+hash = "94b5f0b422f6d052172f3ef661d9d2dbf1fddf30"

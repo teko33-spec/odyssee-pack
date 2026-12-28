@@ -1,0 +1,8 @@
+name = "exposure-fabric-1.21.1-1.9.21.jar"
+filename = "exposure-fabric-1.21.1-1.9.21.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/hB899VmG/versions/V8jUhCBa/exposure-fabric-1.21.1-1.9.21.jar"
+hash-format = "sha1"
+hash = "0e3223d7ef9a913685ac7ebc82fa8f4ef61565be"

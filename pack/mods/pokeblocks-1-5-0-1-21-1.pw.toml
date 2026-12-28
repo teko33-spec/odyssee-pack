@@ -1,0 +1,8 @@
+name = "pokeblocks-1.5.0-1.21.1.jar"
+filename = "pokeblocks-1.5.0-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/hnOfcjSq/versions/qlp66lU8/pokeblocks-1.5.0-1.21.1.jar"
+hash-format = "sha1"
+hash = "a767426171b3085775b57bfd53b66fe7fa6edd88"

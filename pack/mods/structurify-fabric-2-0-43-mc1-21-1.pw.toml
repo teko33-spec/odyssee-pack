@@ -1,0 +1,8 @@
+name = "structurify-fabric-2.0.43+mc1.21.1.jar"
+filename = "structurify-fabric-2.0.43+mc1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/yz7AM2zx/versions/KAN9hrFX/structurify-fabric-2.0.43%2Bmc1.21.1.jar"
+hash-format = "sha1"
+hash = "322de784f5719927132f87e09c1eb0d2a2a20a39"

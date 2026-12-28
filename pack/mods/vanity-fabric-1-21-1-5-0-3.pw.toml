@@ -1,0 +1,8 @@
+name = "vanity-fabric-1.21.1-5.0.3.jar"
+filename = "vanity-fabric-1.21.1-5.0.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/kEcg2xYc/versions/hOWzs4kE/vanity-fabric-1.21.1-5.0.3.jar"
+hash-format = "sha1"
+hash = "bdb17a537809b7bd4779352c6025d0796490e003"

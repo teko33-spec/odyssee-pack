@@ -1,0 +1,8 @@
+name = "particlerain-4.0.5-1.21.1-fabric.jar"
+filename = "particlerain-4.0.5-1.21.1-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/nrikgvxm/versions/vMBORBq4/particlerain-4.0.5%2B1.21.1-fabric.jar"
+hash-format = "sha1"
+hash = "8a08b14a5e0790fac2320bc1b1b9cc7135ef524c"

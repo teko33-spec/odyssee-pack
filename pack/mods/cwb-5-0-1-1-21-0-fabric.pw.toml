@@ -1,0 +1,8 @@
+name = "cwb-5.0.1-1.21.0.fabric.jar"
+filename = "cwb-5.0.1-1.21.0.fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ETlrkaYF/versions/eZk0ksnn/cwb-5.0.1%2B1.21.0.fabric.jar"
+hash-format = "sha1"
+hash = "aa0551672571249ffbba012bca89e440c6beb6d9"

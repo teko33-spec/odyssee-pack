@@ -1,0 +1,8 @@
+name = "AllTheMons x MegaShowdown Radiants1.2.2 (1.7).zip"
+filename = "AllTheMons x MegaShowdown Radiants1.2.2 (1.7).zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/fjpDZGVW/versions/pO92UNVt/AllTheMons%20x%20MegaShowdown%20Radiants1.2.2%20%281.7%29.zip"
+hash-format = "sha1"
+hash = "ccfd7b9346a8f9d0d06c2cf7479bf87a5d0a85fe"

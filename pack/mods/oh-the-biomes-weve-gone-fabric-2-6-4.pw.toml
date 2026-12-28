@@ -1,0 +1,8 @@
+name = "Oh-The-Biomes-Weve-Gone-Fabric-2.6.4.jar"
+filename = "Oh-The-Biomes-Weve-Gone-Fabric-2.6.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/NTi7d3Xc/versions/in28sun8/Oh-The-Biomes-Weve-Gone-Fabric-2.6.4.jar"
+hash-format = "sha1"
+hash = "ffa32e02641c944e101fbc2d8e4cad9f787abde5"

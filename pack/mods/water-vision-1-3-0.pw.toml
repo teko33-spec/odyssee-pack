@@ -1,0 +1,8 @@
+name = "water_vision-1.3.0.jar"
+filename = "water_vision-1.3.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/CXryw0YT/versions/K1PJzW2b/water_vision-1.3.0.jar"
+hash-format = "sha1"
+hash = "d1844042add44f0bf2b278c43ecd1fec664fc7ca"

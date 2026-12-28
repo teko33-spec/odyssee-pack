@@ -1,0 +1,8 @@
+name = "CobbleFurnies-Fabric-1.21.1-1.2.1.jar"
+filename = "CobbleFurnies-Fabric-1.21.1-1.2.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/AXY1OO9m/versions/yKsrxgkQ/CobbleFurnies-Fabric-1.21.1-1.2.1.jar"
+hash-format = "sha1"
+hash = "b3d6470464f66b791dc0f750609b862166c8ea50"

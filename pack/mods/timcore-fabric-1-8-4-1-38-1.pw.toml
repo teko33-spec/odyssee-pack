@@ -1,0 +1,8 @@
+name = "timcore-fabric-1.8.4-1.38.1.jar"
+filename = "timcore-fabric-1.8.4-1.38.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/lVP9aUaY/versions/S7h2evzC/timcore-fabric-1.8.4-1.38.1.jar"
+hash-format = "sha1"
+hash = "316873808f0e04a6fb8373fe12d902a967f977aa"

@@ -1,0 +1,8 @@
+name = "regions-unexplored-0.6.3-fabric-21.1.jar"
+filename = "regions-unexplored-0.6.3-fabric-21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Tkikq67H/versions/5ZkSTA6y/regions-unexplored-0.6.3-fabric-21.1.jar"
+hash-format = "sha1"
+hash = "e4257145e48beb1be4b69458424791fda6f34c6c"

@@ -1,0 +1,8 @@
+name = "collective-1.21.1-9.8.jar"
+filename = "collective-1.21.1-9.8.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/e0M1UDsY/versions/KbNtpjar/collective-1.21.1-9.8.jar"
+hash-format = "sha1"
+hash = "0ed375bfb67957a7b1f0717fe4243100b7ec9242"

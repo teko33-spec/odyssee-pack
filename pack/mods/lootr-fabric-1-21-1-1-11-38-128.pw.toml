@@ -1,0 +1,8 @@
+name = "lootr-fabric-1.21.1-1.11.38.128.jar"
+filename = "lootr-fabric-1.21.1-1.11.38.128.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/EltpO5cN/versions/YEKG3CzF/lootr-fabric-1.21.1-1.11.38.128.jar"
+hash-format = "sha1"
+hash = "814eb3e9b44d79384076e46d6d198997df2557f1"

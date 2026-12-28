@@ -1,0 +1,8 @@
+name = "emi_loot-0.7.10-1.21-fabric.jar"
+filename = "emi_loot-0.7.10-1.21-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/qbbO7Jns/versions/chrXGXQA/emi_loot-0.7.10%2B1.21%2Bfabric.jar"
+hash-format = "sha1"
+hash = "aa1a41b26aaecdbe1203a5afcec24725408406f6"

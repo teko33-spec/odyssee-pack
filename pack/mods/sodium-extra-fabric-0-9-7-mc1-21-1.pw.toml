@@ -1,0 +1,8 @@
+name = "sodium-extra-fabric-0.9.7-mc1.21.1.jar"
+filename = "sodium-extra-fabric-0.9.7-mc1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/PtjYWJkn/versions/UsLjElKS/sodium-extra-fabric-0.9.7%2Bmc1.21.1.jar"
+hash-format = "sha1"
+hash = "9d0cc39450b436230f7902619273111734ec27cb"

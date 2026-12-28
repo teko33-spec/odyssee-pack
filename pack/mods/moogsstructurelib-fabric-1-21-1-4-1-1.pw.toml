@@ -1,0 +1,8 @@
+name = "MoogsStructureLib-fabric-1.21.1-4.1.1.jar"
+filename = "MoogsStructureLib-fabric-1.21.1-4.1.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/1oUDhxuy/versions/SL9DmVp9/MoogsStructureLib-fabric-1.21.1-4.1.1.jar"
+hash-format = "sha1"
+hash = "9cf005f025114f6ac0eea4e2478825fcb4ce2c37"

@@ -1,0 +1,8 @@
+name = "asymmetricbattles-fabric-1.5.8-1.21.1.jar"
+filename = "asymmetricbattles-fabric-1.5.8-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/sI88vVWl/versions/Nv17Awzr/asymmetricbattles-fabric-1.5.8%2B1.21.1.jar"
+hash-format = "sha1"
+hash = "76f1bcd76d19a17e38c7e4c799337a9814e5b1d3"

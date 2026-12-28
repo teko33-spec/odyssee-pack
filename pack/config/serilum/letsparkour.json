@@ -1,0 +1,51 @@
+{
+	"//": "These settings are easier to change in-game! Mod List -> Let's Parkour -> Config",
+	"Enable Let's Parkour": {
+		"//": "Whether Let's Parkour is enabled. When disabled, none of its features run and its other settings are hidden. Takes effect after a restart.",
+		"value": true
+	},
+	"enableSlowParkourBlock": {
+		"//": "Whether the slow parkour block functionality should be enabled.",
+		"value": true
+	},
+	"enableFastParkourBlock": {
+		"//": "Whether the fast parkour block functionality should be enabled.",
+		"value": true
+	},
+	"enableJumpParkourBlock": {
+		"//": "Whether the jump parkour block functionality should be enabled.",
+		"value": true
+	},
+	"enableSoftParkourBlock": {
+		"//": "Whether the soft parkour block functionality should be enabled.",
+		"value": true
+	},
+	"enableJellyParkourBlock": {
+		"//": "Whether the jelly parkour block functionality should be enabled.",
+		"value": true
+	},
+	"enableSlipperyParkourBlock": {
+		"//": "Whether the slippery parkour block functionality should be enabled.",
+		"value": true
+	},
+	"enableTrapdoorParkourBlock": {
+		"//": "Whether the trapdoor block functionality should be enabled.",
+		"value": true
+	},
+	"slowBlockBaseSpeedFactor": {
+		"//": "The base speed factor of the slow parkour block.",
+		"value": 0.5
+	},
+	"fastBlockBaseSpeedFactor": {
+		"//": "The base speed factor of the fast parkour block.",
+		"value": 1.5
+	},
+	"jumpBlockBaseJumpFactor": {
+		"//": "The base jump factor of the jump parkour block.",
+		"value": 2.0
+	},
+	"slipperyBlockBaseFrictionFactor": {
+		"//": "The base friction factor of the slippery parkour block.",
+		"value": 0.95
+	}
+}

@@ -1,0 +1,8 @@
+name = "craftingtweaks-fabric-1.21.1-21.1.5.jar"
+filename = "craftingtweaks-fabric-1.21.1-21.1.5.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/DMu0oBKf/versions/GauFSLw1/craftingtweaks-fabric-1.21.1-21.1.5.jar"
+hash-format = "sha1"
+hash = "d34ae29c4f7383a99425c5befccedee24431b8d2"

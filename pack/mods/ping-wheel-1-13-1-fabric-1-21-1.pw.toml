@@ -1,0 +1,8 @@
+name = "Ping-Wheel-1.13.1-fabric-1.21.1.jar"
+filename = "Ping-Wheel-1.13.1-fabric-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/QQXAdCzh/versions/e5bUuto7/Ping-Wheel-1.13.1-fabric-1.21.1.jar"
+hash-format = "sha1"
+hash = "9fe63c8728d124a48c0856c3ce1a7e29506f47d9"

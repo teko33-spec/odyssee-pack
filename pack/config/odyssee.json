@@ -1,0 +1,14 @@
+{
+  "_aide": "auto \u003d Odyssée s\u0027efface si un mod dédié est présent ; oui / non \u003d forcer. effets : 0 (aucun) à 2 (maximum).",
+  "raids": "auto",
+  "safari": "auto",
+  "breches": "auto",
+  "epreuves": "auto",
+  "sanctuaires_en_double": "auto",
+  "effets": 1.0,
+  "hub": "oui",
+  "hub_reapparition": "oui",
+  "donjon_niveau": 80,
+  "failles_minutes": 30,
+  "sans_modele": "ironhands,ironjugulis,ironboulder"
+}

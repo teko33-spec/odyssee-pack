@@ -1,0 +1,8 @@
+name = "unchained-fabric-1.8.4-1.7.4.jar"
+filename = "unchained-fabric-1.8.4-1.7.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/wh0wnzrT/versions/q5AuBuxL/unchained-fabric-1.8.4-1.7.4.jar"
+hash-format = "sha1"
+hash = "3bbeef31f11b7b6c44ff3d44769b23f5ea380e32"

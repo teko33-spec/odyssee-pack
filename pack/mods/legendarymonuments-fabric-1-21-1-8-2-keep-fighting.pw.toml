@@ -1,0 +1,8 @@
+name = "legendarymonuments-fabric-1.21.1-8.2-Keep-Fighting.jar"
+filename = "legendarymonuments-fabric-1.21.1-8.2-Keep-Fighting.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/m6RyHSbV/versions/dcZ53MPy/legendarymonuments-fabric-1.21.1-8.2-Keep-Fighting.jar"
+hash-format = "sha1"
+hash = "e3bd0302cd39161c4f963025142eefaba94d0565"

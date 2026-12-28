@@ -1,0 +1,8 @@
+name = "lavender-0.1.15+1.21.jar"
+filename = "lavender-0.1.15+1.21.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/D5h9NKNI/versions/gdB0WW0x/lavender-0.1.15%2B1.21.jar"
+hash-format = "sha1"
+hash = "a1ecb564d1cff65e34a5dd60be893bd1d55d93bf"

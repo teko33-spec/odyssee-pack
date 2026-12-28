@@ -1,0 +1,8 @@
+name = "cobblenav-fabric-2.5.1.jar"
+filename = "cobblenav-fabric-2.5.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/bI8Nt3uA/versions/Ow5L2W9n/cobblenav-fabric-2.5.1.jar"
+hash-format = "sha1"
+hash = "e7a0db6ca6274f1b75a3604a6611a65a55b15775"

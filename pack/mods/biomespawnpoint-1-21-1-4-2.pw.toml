@@ -1,0 +1,8 @@
+name = "biomespawnpoint-1.21.1-4.2.jar"
+filename = "biomespawnpoint-1.21.1-4.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/mtfbtanr/versions/bj6Llmkp/biomespawnpoint-1.21.1-4.2.jar"
+hash-format = "sha1"
+hash = "81c86a1b6386a3a075968e8e716d23507d0e540c"

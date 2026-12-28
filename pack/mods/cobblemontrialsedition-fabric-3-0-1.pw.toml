@@ -1,0 +1,8 @@
+name = "CobblemonTrialsEdition-fabric-3.0.1.jar"
+filename = "CobblemonTrialsEdition-fabric-3.0.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/oH4pigcS/versions/o7YyYSqI/CobblemonTrialsEdition-fabric-3.0.1.jar"
+hash-format = "sha1"
+hash = "24190c08d766935ddbd843e321a1f4c609e1d81b"

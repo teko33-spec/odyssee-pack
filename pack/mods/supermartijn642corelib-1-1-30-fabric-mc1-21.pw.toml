@@ -1,0 +1,8 @@
+name = "supermartijn642corelib-1.1.30-fabric-mc1.21.jar"
+filename = "supermartijn642corelib-1.1.30-fabric-mc1.21.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/rOUBggPv/versions/HA4plbku/supermartijn642corelib-1.1.30-fabric-mc1.21.jar"
+hash-format = "sha1"
+hash = "93e4f41269e877b2585f2a9d53f719c2236861a5"

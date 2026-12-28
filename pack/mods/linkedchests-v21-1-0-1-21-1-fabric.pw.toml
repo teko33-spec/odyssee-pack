@@ -1,0 +1,8 @@
+name = "LinkedChests-v21.1.0-1.21.1-Fabric.jar"
+filename = "LinkedChests-v21.1.0-1.21.1-Fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Mr2x2AUf/versions/hYiFHtv0/LinkedChests-v21.1.0-1.21.1-Fabric.jar"
+hash-format = "sha1"
+hash = "a7a422942aa53cec553ca7fc393ca92e879b8699"

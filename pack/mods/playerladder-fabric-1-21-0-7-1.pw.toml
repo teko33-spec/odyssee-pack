@@ -1,0 +1,8 @@
+name = "playerladder-fabric-1.21-0.7.1.jar"
+filename = "playerladder-fabric-1.21-0.7.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/YCcTxyDM/versions/odOUurFE/playerladder-fabric-1.21-0.7.1.jar"
+hash-format = "sha1"
+hash = "7ce791b00ecf2dd79b378453d19bb5d48b408a1c"

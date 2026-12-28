@@ -1,0 +1,8 @@
+name = "cloth-config-15.0.166-fabric.jar"
+filename = "cloth-config-15.0.166-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/9s6osm5g/versions/cJ3qekXn/cloth-config-15.0.166-fabric.jar"
+hash-format = "sha1"
+hash = "7953cdac56f2849b7232c68e8bebb9168c8e312f"

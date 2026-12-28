@@ -1,0 +1,8 @@
+name = "bobby-5.2.4.1+mc1.21.jar"
+filename = "bobby-5.2.4.1+mc1.21.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/M08ruV16/versions/a8r0n94h/bobby-5.2.4.1%2Bmc1.21.jar"
+hash-format = "sha1"
+hash = "6f79364441347b59ccdfd224da5f894c0179330b"

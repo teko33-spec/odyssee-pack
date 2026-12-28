@@ -1,0 +1,8 @@
+name = "sparkle-3.1.0.jar"
+filename = "sparkle-3.1.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Lpsy1gMk/versions/bKGiElgB/sparkle-3.1.0.jar"
+hash-format = "sha1"
+hash = "1d38500c699e90fe017a93f70368251e826b58a7"

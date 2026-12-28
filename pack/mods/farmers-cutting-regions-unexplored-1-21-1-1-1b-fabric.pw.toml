@@ -1,0 +1,8 @@
+name = "farmers-cutting-regions-unexplored-1.21.1-1.1b-fabric.jar"
+filename = "farmers-cutting-regions-unexplored-1.21.1-1.1b-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/lFKDc2ny/versions/R2Vidzqh/farmers-cutting-regions-unexplored-1.21.1-1.1b-fabric.jar"
+hash-format = "sha1"
+hash = "1ef5d17aa4830be1180d018170fd111661a240e8"

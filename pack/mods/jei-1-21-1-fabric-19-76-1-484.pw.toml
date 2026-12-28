@@ -1,0 +1,8 @@
+name = "jei-1.21.1-fabric-19.76.1.484.jar"
+filename = "jei-1.21.1-fabric-19.76.1.484.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/u6dRKJwZ/versions/VCxABAyw/jei-1.21.1-fabric-19.76.1.484.jar"
+hash-format = "sha1"
+hash = "657edddc98fa3e387426548d0079aec60a803dbf"

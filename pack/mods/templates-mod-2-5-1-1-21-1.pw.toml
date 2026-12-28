@@ -1,0 +1,8 @@
+name = "templates-mod-2.5.1+1.21.1.jar"
+filename = "templates-mod-2.5.1+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/cL15qXuP/versions/k1KUqPNU/templates-mod-2.5.1%2B1.21.1.jar"
+hash-format = "sha1"
+hash = "3e182f2ba822aaccbedec39c429dbed7665da93b"

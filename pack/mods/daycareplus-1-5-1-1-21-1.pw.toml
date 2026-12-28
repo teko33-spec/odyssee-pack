@@ -1,0 +1,8 @@
+name = "daycareplus-1.5.1+1.21.1.jar"
+filename = "daycareplus-1.5.1+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/sw1l2uBq/versions/f4qMJvqk/daycareplus-1.5.1%2B1.21.1.jar"
+hash-format = "sha1"
+hash = "1c7a5dab5d4141bec431cd80e34087544aa8caee"

@@ -1,0 +1,8 @@
+name = "advancementframes-1.21-2.3.2-fabric.jar"
+filename = "advancementframes-1.21-2.3.2-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/zUBn5hHr/versions/qJpwwrxB/advancementframes-1.21-2.3.2-fabric.jar"
+hash-format = "sha1"
+hash = "d14056152c53b9c0cac4b7ea5daa4e45cee966f2"

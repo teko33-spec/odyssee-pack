@@ -1,0 +1,8 @@
+name = "cobblemon_wonder_trade-fabric-1.2.2.jar"
+filename = "cobblemon_wonder_trade-fabric-1.2.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/bfndVmco/versions/AnsIGsWP/cobblemon_wonder_trade-fabric-1.2.2.jar"
+hash-format = "sha1"
+hash = "d47888bcc0411b3ef6ac6d0039166edcc74624a4"

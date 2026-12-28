@@ -1,0 +1,8 @@
+name = "EuphoriaPatcher-1.11.8-r5.10.1-fabric.jar"
+filename = "EuphoriaPatcher-1.11.8-r5.10.1-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/4H6sumDB/versions/EvJ02zHJ/EuphoriaPatcher-1.11.8-r5.10.1-fabric.jar"
+hash-format = "sha1"
+hash = "91d60ded7697eff982fc1b9e7d8e4e6333fafc95"

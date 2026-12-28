@@ -1,0 +1,13 @@
+name = "ftb-quests-fabric-2101.1.42.jar"
+filename = "ftb-quests-fabric-2101.1.42.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "59b9ea474eab1d953cf5ca26d97364fb44976f1e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10412789
+project-id = 438496
