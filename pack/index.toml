@@ -1980,7 +1980,7 @@ metafile = true
 
 [[files]]
 file = "mods/cobblemon-odyssee.jar"
-hash = "3ed782d8bac168af6429f60162f10e3c9dc817bf9a7b469e6e9868de0d7465bd"
+hash = "8ab1e58b0c5789d6ab775b7bf0fa74b060357b726e7d41b6974902a17545aea0"
 
 [[files]]
 file = "mods/cobblemon-quests-reloaded-1-21-1-fabric-2-0-2-1-8.pw.toml"
