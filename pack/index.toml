@@ -1760,6 +1760,10 @@ hash = "74734b6df74aa140a8b36bc92c55d7f8cd28c1b68d6132fc63c8df30cd4e17d2"
 preserve = true
 
 [[files]]
+file = "mods/AllTheMons-modeles-manquants.jar"
+hash = "a1f8913be79546266db9ae77a3cb876e30aee400141efd7ff72aa479f2de06e9"
+
+[[files]]
 file = "mods/accessories-compat-layer-fabric-0-1-13-1-21-1.pw.toml"
 hash = "386cb1b417b885c07f3b8664f1ba16d469d6eefcc68bc7312a9ce5a266d1f0ab"
 metafile = true
