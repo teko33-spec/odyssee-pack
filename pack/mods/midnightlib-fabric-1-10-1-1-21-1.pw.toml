@@ -1,8 +1,0 @@
-name = "midnightlib-fabric-1.10.1-1.21.1.jar"
-filename = "midnightlib-fabric-1.10.1-1.21.1.jar"
-side = "both"
-
-[download]
-url = "https://cdn.modrinth.com/data/codAaoxh/versions/JMnltNRl/midnightlib-fabric-1.10.1%2B1.21.1.jar"
-hash-format = "sha1"
-hash = "8764f881e06048b6d7144cc771500d174ce3e071"

@@ -1,8 +1,0 @@
-name = "uilib-fabric-9.1.1.jar"
-filename = "uilib-fabric-9.1.1.jar"
-side = "both"
-
-[download]
-url = "https://cdn.modrinth.com/data/AOEDs9Al/versions/mXcoHzGg/uilib-fabric-9.1.1.jar"
-hash-format = "sha1"
-hash = "be053300d5068d22aeb85745b536d98dc62da0fb"

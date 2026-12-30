@@ -1,8 +1,0 @@
-name = "numismatic-overhaul-0.3.5+1.21.jar"
-filename = "numismatic-overhaul-0.3.5+1.21.jar"
-side = "both"
-
-[download]
-url = "https://cdn.modrinth.com/data/ZXm8hVxN/versions/Ls16xJ6W/numismatic-overhaul-0.3.5%2B1.21.jar"
-hash-format = "sha1"
-hash = "58b63790cf9c256128b8ebceec5b01f454e64450"

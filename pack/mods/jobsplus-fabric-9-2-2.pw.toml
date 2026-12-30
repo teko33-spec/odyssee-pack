@@ -1,8 +1,0 @@
-name = "jobsplus-fabric-9.2.2.jar"
-filename = "jobsplus-fabric-9.2.2.jar"
-side = "both"
-
-[download]
-url = "https://cdn.modrinth.com/data/hxGLlCnq/versions/W5pPmTsX/jobsplus-fabric-9.2.2.jar"
-hash-format = "sha1"
-hash = "82d20b33c878ccdbbf015b356743cd00b5feb212"

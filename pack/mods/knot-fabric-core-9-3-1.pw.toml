@@ -1,8 +1,0 @@
-name = "knot-fabric-core-9.3.1.jar"
-filename = "knot-fabric-core-9.3.1.jar"
-side = "both"
-
-[download]
-url = "https://cdn.modrinth.com/data/V9WxBDCZ/versions/qY9QkRVY/knot-fabric-core-9.3.1.jar"
-hash-format = "sha1"
-hash = "aa21bc5d8f630824c935d0294fbc89141cdf70cf"
