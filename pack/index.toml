@@ -2951,3 +2951,8 @@ metafile = true
 file = "resourcepacks/rct-trainers-1-7-v2-2.pw.toml"
 hash = "753359b3154ec6ec8ad254066a9dc9500bd1f7cea397935b1a1bd6c66dd6c4c3"
 metafile = true
+
+[[files]]
+file = "shaderpacks/complementaryreimagined-r5-10-1.pw.toml"
+hash = "b231d241c9f3a891e059b199c3262d1050ef6610b000eadc4a9861462b804fe1"
+metafile = true
