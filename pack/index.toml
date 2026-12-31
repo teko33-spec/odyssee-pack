@@ -1949,18 +1949,13 @@ hash = "cdc5fcc0258593947f7da8896774151f696301fe5029eee6a8fc02192710d471"
 metafile = true
 
 [[files]]
-file = "mods/cobblemon-infinite-stamina-1-4.pw.toml"
-hash = "cc7235bdfae9e577740257424e7f1c90e17af5582cfd1f248db5c7cc094369c9"
-metafile = true
-
-[[files]]
 file = "mods/cobblemon-knowlogy-fabric-1-6-0-beta-1-1-21-1.pw.toml"
 hash = "38cd9bbf1b725dbf4bba4b75bfef33310cd9d60d802fd54c9fbc94cd72f6779c"
 metafile = true
 
 [[files]]
 file = "mods/cobblemon-odyssee.jar"
-hash = "164247f0f746c2bdc929972334b6c440989f1a0a61a5b31f68836bbad380e382"
+hash = "6d1cc31669688f90bef758afbcc7d3466eea1b8c7bea64e7beb6b9991ec95200"
 
 [[files]]
 file = "mods/cobblemon-quests-reloaded-1-21-1-fabric-2-0-2-1-8.pw.toml"

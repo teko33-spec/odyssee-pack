@@ -1,11 +1,11 @@
 name = "Cobblemon odyssée"
-version = "2026.12.30-2343"
+version = "2026.12.31-0842"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "49bef775f54f787db46c9894883410ae327a823512694e8d3b0846a0fc1467e1"
+hash = "7439a086cebffefff486b35a58bbfb339e70704fe479141f448b4bd75840ee71"
 
 [versions]
 fabric = "0.20.1"
